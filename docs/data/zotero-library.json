@@ -578,7 +578,7 @@
       },
       "meta": {
         "numCollections": 0,
-        "numItems": 1
+        "numItems": 2
       },
       "data": {
         "key": "KX68RC28",
@@ -734,7 +734,7 @@
       },
       "meta": {
         "numCollections": 0,
-        "numItems": 1
+        "numItems": 2
       },
       "data": {
         "key": "5DKH37X7",
@@ -1370,6 +1370,153 @@
     }
   ],
   "items": [
+    {
+      "key": "924MB3RS",
+      "version": 1970,
+      "library": {
+        "type": "group",
+        "id": 5816477,
+        "name": "WCRP-CORDEX",
+        "links": {
+          "alternate": {
+            "href": "https://www.zotero.org/groups/wcrp-cordex",
+            "type": "text/html"
+          }
+        }
+      },
+      "links": {
+        "self": {
+          "href": "https://api.zotero.org/groups/5816477/items/924MB3RS",
+          "type": "application/json"
+        },
+        "alternate": {
+          "href": "https://www.zotero.org/groups/wcrp-cordex/items/924MB3RS",
+          "type": "text/html"
+        }
+      },
+      "meta": {
+        "createdByUser": {
+          "id": 16221,
+          "username": "jesusff",
+          "name": "Jesus Fernandez",
+          "links": {
+            "alternate": {
+              "href": "https://www.zotero.org/jesusff",
+              "type": "text/html"
+            }
+          }
+        },
+        "creatorSummary": "Bettolli et al.",
+        "parsedDate": "2026-08-06",
+        "numChildren": 0
+      },
+      "data": {
+        "key": "924MB3RS",
+        "version": 1970,
+        "itemType": "journalArticle",
+        "title": "Advances in regional climate science in South America and Central America during the CORDEX Era",
+        "creators": [
+          {
+            "creatorType": "author",
+            "firstName": "Maria Laura",
+            "lastName": "Bettolli"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Tereza",
+            "lastName": "Cavazos"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Michelle Simoes",
+            "lastName": "Reboita"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Rosmeri",
+            "lastName": "Porfirio Da Rocha"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Maria Leidinice",
+            "lastName": "Da Silva"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Hugo G.",
+            "lastName": "Hidalgo"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Silvina",
+            "lastName": "Solman"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Matias",
+            "lastName": "Olmo"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Ramón",
+            "lastName": "Fuentes Franco"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "José Abraham",
+            "lastName": "Torres-Alavez"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Rocio",
+            "lastName": "Balmaceda-Huarte"
+          },
+          {
+            "creatorType": "editor",
+            "firstName": "Valerio",
+            "lastName": "Lembo"
+          }
+        ],
+        "abstractNote": "Latin America and the Caribbean have made major advances in regional climate modeling in the last 15 years, thanks to scientific initiatives in their different countries and their participation in the Coordinated Regional Downscaling EXperiment of the World Climate Research Program (CORDEX/WCRP). These efforts allowed North/South international cooperation from two CORDEX domains in the region: South America (SAM) and Central America, Mexico and the Caribbean (CAM). Many climate modeling activities and networking were developed in these two domains through capacity building workshops and project meetings on common topics of interest promoted by CORDEX. As a result, numerous studies have been published by scientists from these two domains focused on regional process understanding, climate impacts on different sectors, and assessments of the present state of the regional climate and their projected changes during the 21st century. This article reviews and discusses these topics and presents some challenges for the future advancement of regional climate modeling in CAM and SAM.",
+        "publicationTitle": "PLOS Climate",
+        "publisher": "",
+        "place": "",
+        "date": "2026-8-6",
+        "volume": "5",
+        "issue": "8",
+        "section": "",
+        "partNumber": "",
+        "partTitle": "",
+        "pages": "e0001015",
+        "series": "",
+        "seriesTitle": "",
+        "seriesText": "",
+        "journalAbbreviation": "PLOS Clim",
+        "DOI": "10.1371/journal.pclm.0001015",
+        "citationKey": "",
+        "url": "https://dx.plos.org/10.1371/journal.pclm.0001015",
+        "accessDate": "2026-11-11T17:51:54Z",
+        "PMID": "",
+        "PMCID": "",
+        "ISSN": "2767-3200",
+        "archive": "",
+        "archiveLocation": "",
+        "shortTitle": "",
+        "language": "en",
+        "libraryCatalog": "DOI.org (Crossref)",
+        "callNumber": "",
+        "rights": "",
+        "extra": "",
+        "tags": [],
+        "collections": [
+          "5DKH37X7",
+          "KX68RC28"
+        ],
+        "relations": {},
+        "dateAdded": "2026-11-11T17:51:54Z",
+        "dateModified": "2026-11-11T17:51:54Z"
+      }
+    },
     {
       "key": "IS7X96IX",
       "version": 1968,

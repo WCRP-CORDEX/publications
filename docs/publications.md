@@ -15,11 +15,11 @@
   - [NAM](#collection-jdnpgsz4) (314)
   - [SEA](#collection-rqjremil) (3)
   - [WAS](#collection-bsmf5qnm) (2)
-- [CORDEX-CMIP6](#collection-uygt8hav) (72)
+- [CORDEX-CMIP6](#collection-uygt8hav) (74)
   - [AFR](#collection-y9wwqtaw) (1)
   - [ANT](#collection-zz8p57vc) (1)
   - [AUS](#collection-pmfvbkw8) (22)
-  - [CAM](#collection-5dkh37x7) (1)
+  - [CAM](#collection-5dkh37x7) (2)
   - [CAS](#collection-hv5iejp8) (2)
   - [CORE](#collection-qrteqdar) (2)
   - [EAS](#collection-gvpp5p7s) (4)
@@ -27,7 +27,7 @@
     - [Community publications](#collection-87rmmudx) (3)
   - [MED](#collection-cvb532f5) (21)
   - [NAM](#collection-ic9w46ub) (1)
-  - [SAM](#collection-kx68rc28) (1)
+  - [SAM](#collection-kx68rc28) (2)
   - [SEA](#collection-z3qxrazw) (5)
   - [WAS](#collection-q6mv4lzq) (1)
 - [CORDEX-FPS-CONV](#collection-sqp8s37v) (17)
@@ -838,7 +838,7 @@
 - Ali S., Reboita M.S., Kiani R.S. (2021) **21st century precipitation and monsoonal shift over Pakistan and Upper Indus Basin (UIB) using high-resolution projections**. *Science of The Total Environment*. [10.1016/j.scitotenv.2021.149139](https://doi.org/10.1016/j.scitotenv.2021.149139)
 
 <a id="collection-uygt8hav"></a>
-## CORDEX-CMIP6 (72)
+## CORDEX-CMIP6 (74)
 
 ### 2024 (1)
 
@@ -903,7 +903,11 @@
 - Di Virgilio G., Ji F., Tam E., Nishant N., Evans J.P., Thomas C., Riley M.L., Beyer K., Grose M.R., Narsey S., Delage F. (2022) **Selecting CMIP6 GCMs for CORDEX Dynamical Downscaling: Model Performance, Independence, and Climate Change Signals**. *Earth's Future*. [10.1029/2021EF002625](https://doi.org/10.1029/2021EF002625)
 
 <a id="collection-5dkh37x7"></a>
-### CAM (1)
+### CAM (2)
+
+#### 2026 (1)
+
+- Bettolli M.L., Cavazos T., Reboita M.S., Porfirio Da Rocha R., Da Silva M.L., Hidalgo H.G., Solman S., Olmo M., Fuentes Franco R., Torres-Alavez J.A., Balmaceda-Huarte R. (2026) **Advances in regional climate science in South America and Central America during the CORDEX Era**. *PLOS Climate*. [10.1371/journal.pclm.0001015](https://doi.org/10.1371/journal.pclm.0001015)
 
 #### 2025 (1)
 
@@ -1017,7 +1021,11 @@
 - Paquin D., McCray C.D., Gauthier C.B., Giguère M., Asselin O., Bourgault P., Labonté M.-P., Matte D. (2025) **The Ouranos CRCM5-CMIP6 ensemble: A dynamically downscaled ensemble of CMIP6 simulations over North America**. *Scientific Data*. [10.1038/s41597-025-06289-7](https://doi.org/10.1038/s41597-025-06289-7)
 
 <a id="collection-kx68rc28"></a>
-### SAM (1)
+### SAM (2)
+
+#### 2026 (1)
+
+- Bettolli M.L., Cavazos T., Reboita M.S., Porfirio Da Rocha R., Da Silva M.L., Hidalgo H.G., Solman S., Olmo M., Fuentes Franco R., Torres-Alavez J.A., Balmaceda-Huarte R. (2026) **Advances in regional climate science in South America and Central America during the CORDEX Era**. *PLOS Climate*. [10.1371/journal.pclm.0001015](https://doi.org/10.1371/journal.pclm.0001015)
 
 #### 2025 (1)
 

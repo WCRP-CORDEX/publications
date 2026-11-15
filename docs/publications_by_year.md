@@ -2,7 +2,7 @@
 
 ## Table of Contents
 
-- [2026](#year-2026) (37)
+- [2026](#year-2026) (38)
 - [2025](#year-2025) (110)
 - [2024](#year-2024) (74)
 - [2023](#year-2023) (74)
@@ -24,13 +24,14 @@
 ---
 
 <a id="year-2026"></a>
-## 2026 (37)
+## 2026 (38)
 
 - Anav A., Hamitouche M., Fois M., Catalano F., Napolitano E., Sannino G., Struglia M.V. (2026) **The regional Earth system model ENEA-REG (version 3.0): development and validation for the Med-CORDEX region**. *Climate and Earth system modeling*. [10.5194/egusphere-2026-5695](https://doi.org/10.5194/egusphere-2026-5695)
 - Arjdal K., Driouech F., Balhane S., Manzanas R. (2026) **Compound Heatwaves in North Africa: Mechanisms and Model Capabilities**. *Earth Systems and Environment*. [10.1007/s41748-026-01164-w](https://doi.org/10.1007/s41748-026-01164-w)
 - Ashfaq M., Coppola E., Lennard C., Teichmann C., Rastogi D., Massoud E., Buonomo E., Im E.-S., Zittis G., Evans J.P., Fernandez J., Evans K.J., Silva M.L.D., Adinolfi M., Bukovsky M., Rocha R.P.D., Hasson S.U., Solman S.A., Sobolowski S., Das S., Brands S., Cavazos T., Ngo-Duc T., Gao X. (2026) **A Multi-Criteria Framework for CORDEX-CORE2 GCM Selection**. *Geoscientific Model Development*. [10.5194/egusphere-2026-2649](https://doi.org/10.5194/egusphere-2026-2649)
 - Baldan D., Chauvier‐Mendes Y., Panzeri D., Cossarini G., Solidoro C., Bandelj V. (2026) **The Geography of Mediterranean Benthic Communities Under Climate Change**. *Global Change Biology*. [10.1111/gcb.70725](https://doi.org/10.1111/gcb.70725)
 - Barral Q.-B., Estournel C., Waldman R., Parras-Berrocal I., Marsaleix P., Sevault F. (2026) **A high-emission future scenario in a sub-kilometric simulation of the Northwestern Mediterranean destabilizes the circulation and induces a seasonal Balearic Gyre**. *Numerical Models/Mesoscale to submesoscale dynamics*. [10.5194/egusphere-2026-1480](https://doi.org/10.5194/egusphere-2026-1480)
+- Bettolli M.L., Cavazos T., Reboita M.S., Porfirio Da Rocha R., Da Silva M.L., Hidalgo H.G., Solman S., Olmo M., Fuentes Franco R., Torres-Alavez J.A., Balmaceda-Huarte R. (2026) **Advances in regional climate science in South America and Central America during the CORDEX Era**. *PLOS Climate*. [10.1371/journal.pclm.0001015](https://doi.org/10.1371/journal.pclm.0001015)
 - Bresson É., Dupuis É., Bourgault P. (2026) **Bias-adjusted projections of snow cover over eastern Canada using an ensemble of regional climate models**. *The Cryosphere*. [10.5194/tc-20-333-2026](https://doi.org/10.5194/tc-20-333-2026)
 - Bukovsky M.S., McGinnis S., McCrary R.R., Mearns L.O. (2026) **Towards a Process-Informed Framework for Assessing the Credibility of Statistical and Dynamical Downscaling Methods**. *Climate*. [10.3390/cli14020031](https://doi.org/10.3390/cli14020031)
 - Chun K.P., Aragão L., Olmo M.E., Nguyen V.D., Risanto C.B., Bettolli M.L., Ezber Y., Toker E., Varotsos K.V. (2026) **New horizons in statistical downscaling and AI approaches for sustainable km-scale climate simulations**. *npj Climate and Atmospheric Science*. [10.1038/s41612-026-01424-6](https://doi.org/10.1038/s41612-026-01424-6)
