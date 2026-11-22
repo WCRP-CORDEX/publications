@@ -2,8 +2,8 @@
 
 ## Table of Contents
 
-- [2026](#year-2026) (38)
-- [2025](#year-2025) (110)
+- [2026](#year-2026) (39)
+- [2025](#year-2025) (109)
 - [2024](#year-2024) (74)
 - [2023](#year-2023) (74)
 - [2022](#year-2022) (53)
@@ -24,7 +24,7 @@
 ---
 
 <a id="year-2026"></a>
-## 2026 (38)
+## 2026 (39)
 
 - Anav A., Hamitouche M., Fois M., Catalano F., Napolitano E., Sannino G., Struglia M.V. (2026) **The regional Earth system model ENEA-REG (version 3.0): development and validation for the Med-CORDEX region**. *Climate and Earth system modeling*. [10.5194/egusphere-2026-5695](https://doi.org/10.5194/egusphere-2026-5695)
 - Arjdal K., Driouech F., Balhane S., Manzanas R. (2026) **Compound Heatwaves in North Africa: Mechanisms and Model Capabilities**. *Earth Systems and Environment*. [10.1007/s41748-026-01164-w](https://doi.org/10.1007/s41748-026-01164-w)
@@ -40,6 +40,7 @@
 - Diez-Sierra J., Zazulie N., Langendijk G.S., Quintana Y., Adinolfi M., Bohmann M., Buntemeyer L., Buonomo E., Caluwaerts S., Campanale A., Cardoso R.M., Carvalho D., Casanueva A., Demuzere M., Endreny T., Fernández J., Ghilain N., Goergen K., Halenka T., Hoffmann P., Katragkou E., Kotlarski S., Ludwig P., Maurer V., Milovac J., Nogherotto R., Pavlidis V., Pietikäinen J.-P., Raffa M., Rechid D., Schulz J.-P., Serras F., Simon-Moral A., Soares P.M., Sobolowski S., Teichmann C., Vandelanotte K., Vanderkelen I., Wang F. (2026) **Urban climate evaluation in the upcoming generation of CMIP6-Driven EURO-CORDEX regional climate simulations**. *Urban Climate*. [10.1016/j.uclim.2026.103103](https://doi.org/10.1016/j.uclim.2026.103103)
 - Evans J.P., Thatcher M., Argüeso D., Di Luca A., Trancoso R., Andrys J., Chapman S., Di Virgilio G., Dowdy A., Fita L., Gibson P.B., Grose M., Howard E., Ji F., Kala J., Katzfey J., Khadke L., Mughal O., Ng B., Rampal N., Stassen C., Stuart S.J., Su C.H., Syktus J., Truong S.C.H., Ye H. (2026) **Fifteen years of regional climate downscaling in CORDEX-Australasia**. *PLOS Climate*. [10.1371/journal.pclm.0001066](https://doi.org/10.1371/journal.pclm.0001066)
 - Geyer B., Campanale A., Churiulin E., Feldmann H., Goergen K., Hagemann S., Ho-Hagemann H.T.M., Karadan M.M., Keuler K., Khain P., Lawand D., Ludwig P., Maurer V., Petrov S., Poll S., Purr C., Russo E., Schubert-Frisius M., Schulz J.-P., Singh S., Steger C., Truhetz H., Will A. (2026) **Optimisation of ICON-CLM for the EURO-CORDEX domain: developments, sensitivities, tuning**. *DOI.org (Crossref)*. [10.5194/egusphere-2025-4726](https://doi.org/10.5194/egusphere-2025-4726)
+- Gilbert E., Torres-Alavez J.A., Hofsteenge M.G., Van De Berg W.J., Boberg F., Christensen O.B., Van Dalum C.T., Fettweis X., Gumber S., Hansen N., Kittel C., Lambin C., Maure D., Mottram R., Olesen M., Orr A., Phillips T., Van Tiggelen M., Verro K., Mooney P.A. (2026) **The PolarRES dataset: a state-of-the-art regional climate model ensemble for understanding Antarctic climate**. *The Cryosphere*. [10.5194/tc-20-2629-2026](https://doi.org/10.5194/tc-20-2629-2026)
 - Hamitouche M., Fosser G., RafieeiNasab A., Anav A. (2026) **Towards improved Euro-Mediterranean discharge simulations in regional coupled climate models: a comparative assessment of hydrologic performance**. *Geoscientific Model Development*. [10.5194/gmd-19-2881-2026](https://doi.org/10.5194/gmd-19-2881-2026)
 - Ji F., El Rafei M., Di Virgilio G., Kala J., Evans J.P., Andrys J., Tam E., White S., Choudhury D., Goyal R., Rocha C., Li Y., Riley M.L. (2026) **Three Generations of NARCliM: Evaluation of Precipitation, Temperature and Their Extremes Over the CORDEX Australasia Domain**. *International Journal of Climatology*. [10.1002/joc.70353](https://doi.org/10.1002/joc.70353)
 - Kyriakidis I., Pavlidis V., Gkolemi M., Mitraka Z., Chrysoulakis N., Milovac J., Fernandez J., Katragkou E. (2026) **A new Earth Observation–based WRF configuration for urban regional climate simulations over Paris**. *Geoscientific Model Development*. [10.5194/gmd-19-8709-2026](https://doi.org/10.5194/gmd-19-8709-2026)
@@ -66,7 +67,7 @@
 - Zazulie N., Nogherotto R., Coppola E., Diez-Sierra J., Raffaele F., Giuliani G., Outten S. (2026) **Future projections of Climate Hazards in Urban and Rural Areas for European Cities Using Euro-CORDEX ensemble**. *Climate Dynamics*. [10.21203/rs.3.rs-8368518/v1](https://doi.org/10.21203/rs.3.rs-8368518/v1)
 
 <a id="year-2025"></a>
-## 2025 (110)
+## 2025 (109)
 
 - Achugbu I.C., Chen L., Hu Q., Muñoz-Arriola F. (2025) **Evaluating the Historical Performance and Future Change in Extreme Precipitation Indices over the Missouri River Basin Based on NA-CORDEX Multimodel Ensemble**. *Atmosphere*. [10.3390/atmos16050579](https://doi.org/10.3390/atmos16050579)
 - Ahamed R.A., Maharana P., Sharma A., Dimri A.P. (2025) **The representation of temperature over Northeast India: assessing the performance of CORDEX‑CORE model experiments**. *Theoretical and Applied Climatology*. [10.1007/s00704-024-05336-4](https://doi.org/10.1007/s00704-024-05336-4)
@@ -112,7 +113,6 @@
 - Fallah B., Rostami M., Russo E., Harder P., Menz C., Hoffmann P., Didovets I., Hattermann F.F. (2025) **Climate model downscaling in central Asia: a dynamical and a neural network approach**. *Geoscientific Model Development*. [10.5194/gmd-18-161-2025](https://doi.org/10.5194/gmd-18-161-2025)
 - Ganguli A., Feinstein J., Raji I., Akinsanola A., Aghili C., Jung C., Branham J., Wall T., Huang W., Kotamarthi R. (2025) **Bias correcting regional scale Earth system model projections: Novel approach using empirical mode decomposition**. *Geoscientific Model Development*. [10.5194/gmd-18-8313-2025](https://doi.org/10.5194/gmd-18-8313-2025)
 - Getahun E., Prada A.F., Zhang Z., Keefer L., Qie G. (2025) **Comprehensive Hydrologic Modeling for Evaluating Impacts of Future Water Uses and Climate Change on Water Resources Sustainability. Water Resources Management**. [10.1007/s11269-025-04333-0](https://doi.org/10.1007/s11269-025-04333-0)
-- Gilbert E., Torres-Alavez J.A., Hofsteenge M.G., Van De Berg W.J., Boberg F., Christensen O.B., Van Dalum C.T., Fettweis X., Gumber S., Hansen N., Kittel C., Lambin C., Maure D., Mottram R., Olesen M., Orr A., Phillips T., Van Tiggelen M., Verro K., Mooney P.A. (2025) **The PolarRES dataset: a state-of-the-art regional climate model ensemble for understanding Antarctic climate**. *DOI.org (Crossref)*. [10.5194/egusphere-2025-4214](https://doi.org/10.5194/egusphere-2025-4214)
 - Gonzalez N.M., Waldman R., Somot S., Sevault F., Chanut J., Giordani H. (2025) **Disentangling tidal and fine-scale processes at the Strait of Gibraltar and their influence on the Mediterranean region**. *Climate Dynamics*. [10.1007/s00382-025-07741-5](https://doi.org/10.1007/s00382-025-07741-5)
 - Greenspan K., Williams B., Williams H., Rahimi S., Hall A., Huang L. (2025) **Preparing for Uncertain Water Futures: An Analysis of Intrannual Snowpack Processes in the Southern Sierra Nevada Under Climate Change**. *Geophysical Research Letters*. [10.1029/2025GL115768](https://doi.org/10.1029/2025GL115768)
 - Guilloteau C., Chen X., Leung L.R., Foufoula-Georgiou E. (2025) **Amplified Mesoscale and Submesoscale Variability and Increased Concentration of Precipitation under Global Warming over Western North America**. [10.1175/JCLI-D-24-0343.1](https://doi.org/10.1175/JCLI-D-24-0343.1)

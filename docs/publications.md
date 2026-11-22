@@ -858,9 +858,9 @@
 <a id="collection-zz8p57vc"></a>
 ### ANT (1)
 
-#### 2025 (1)
+#### 2026 (1)
 
-- Gilbert E., Torres-Alavez J.A., Hofsteenge M.G., Van De Berg W.J., Boberg F., Christensen O.B., Van Dalum C.T., Fettweis X., Gumber S., Hansen N., Kittel C., Lambin C., Maure D., Mottram R., Olesen M., Orr A., Phillips T., Van Tiggelen M., Verro K., Mooney P.A. (2025) **The PolarRES dataset: a state-of-the-art regional climate model ensemble for understanding Antarctic climate**. *DOI.org (Crossref)*. [10.5194/egusphere-2025-4214](https://doi.org/10.5194/egusphere-2025-4214)
+- Gilbert E., Torres-Alavez J.A., Hofsteenge M.G., Van De Berg W.J., Boberg F., Christensen O.B., Van Dalum C.T., Fettweis X., Gumber S., Hansen N., Kittel C., Lambin C., Maure D., Mottram R., Olesen M., Orr A., Phillips T., Van Tiggelen M., Verro K., Mooney P.A. (2026) **The PolarRES dataset: a state-of-the-art regional climate model ensemble for understanding Antarctic climate**. *The Cryosphere*. [10.5194/tc-20-2629-2026](https://doi.org/10.5194/tc-20-2629-2026)
 
 <a id="collection-pmfvbkw8"></a>
 ### AUS (22)

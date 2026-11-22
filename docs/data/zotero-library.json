@@ -1371,6 +1371,192 @@
   ],
   "items": [
     {
+      "key": "22ZUISQL",
+      "version": 1971,
+      "library": {
+        "type": "group",
+        "id": 5816477,
+        "name": "WCRP-CORDEX",
+        "links": {
+          "alternate": {
+            "href": "https://www.zotero.org/groups/wcrp-cordex",
+            "type": "text/html"
+          }
+        }
+      },
+      "links": {
+        "self": {
+          "href": "https://api.zotero.org/groups/5816477/items/22ZUISQL",
+          "type": "application/json"
+        },
+        "alternate": {
+          "href": "https://www.zotero.org/groups/wcrp-cordex/items/22ZUISQL",
+          "type": "text/html"
+        }
+      },
+      "meta": {
+        "createdByUser": {
+          "id": 16221,
+          "username": "jesusff",
+          "name": "Jesus Fernandez",
+          "links": {
+            "alternate": {
+              "href": "https://www.zotero.org/jesusff",
+              "type": "text/html"
+            }
+          }
+        },
+        "creatorSummary": "Gilbert et al.",
+        "parsedDate": "2026-05-06",
+        "numChildren": 0
+      },
+      "data": {
+        "key": "22ZUISQL",
+        "version": 1971,
+        "itemType": "journalArticle",
+        "title": "The PolarRES dataset: a state-of-the-art regional climate model ensemble for understanding Antarctic climate",
+        "creators": [
+          {
+            "creatorType": "author",
+            "firstName": "Ella",
+            "lastName": "Gilbert"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "José Abraham",
+            "lastName": "Torres-Alavez"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Marte G.",
+            "lastName": "Hofsteenge"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Willem Jan",
+            "lastName": "Van De Berg"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Fredrik",
+            "lastName": "Boberg"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Ole Bøssing",
+            "lastName": "Christensen"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Christiaan Timo",
+            "lastName": "Van Dalum"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Xavier",
+            "lastName": "Fettweis"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Siddharth",
+            "lastName": "Gumber"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Nicolaj",
+            "lastName": "Hansen"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Christoph",
+            "lastName": "Kittel"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Clara",
+            "lastName": "Lambin"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Damien",
+            "lastName": "Maure"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Ruth",
+            "lastName": "Mottram"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Martin",
+            "lastName": "Olesen"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Andrew",
+            "lastName": "Orr"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Tony",
+            "lastName": "Phillips"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Maurice",
+            "lastName": "Van Tiggelen"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Kristiina",
+            "lastName": "Verro"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Priscilla A.",
+            "lastName": "Mooney"
+          }
+        ],
+        "abstractNote": "Antarctica's weather and climate have global impacts, influencing weather patterns, ocean currents and sea levels worldwide. However, Antarctica is vast and complex, and the atmospheric processes that govern its climate are strongly influenced by its steep terrain, particularly around the coastal periphery. Our scientific understanding of this complex environment is hampered by the lack of reliable observations and gridded datasets at sufficiently high spatial and temporal resolution. High-resolution regional climate models, RCMs, can provide a solution to the sparsity of observational data and low resolution of reanalyses, facilitating more in-depth assessments of crucial climate variables like precipitation, wind and temperature that are strongly influenced by topography. Here we present and evaluate a comprehensive, high-quality, ∼ 11 km resolution RCM dataset, the PolarRES ensemble, for the period 2000–2019. We show that the ensemble largely out-performs ERA5, especially with regard to variables like coastal winds and precipitation. There are no consistent seasonal differences in biases, but there are persistent regional biases. Victoria Land and the Trans-Antarctic Mountains are the regions the RCMs and ERA5 struggle the most with, which suggests that further investigation and model development is needed in this area. Each RCM has strengths and limitations, but overall the ensemble captures the observed weather and climate of Antarctica well. The PolarRES ensemble offers a novel and exciting way of evaluating climate processes and features, and we encourage researchers to use the data, which are freely available, to explore pertinent climate questions of local, regional and global significance.",
+        "publicationTitle": "The Cryosphere",
+        "publisher": "",
+        "place": "",
+        "date": "2026-05-06",
+        "volume": "20",
+        "issue": "5",
+        "section": "",
+        "partNumber": "",
+        "partTitle": "",
+        "pages": "2629-2658",
+        "series": "",
+        "seriesTitle": "",
+        "seriesText": "",
+        "journalAbbreviation": "The Cryosphere",
+        "DOI": "10.5194/tc-20-2629-2026",
+        "citationKey": "",
+        "url": "https://tc.copernicus.org/articles/20/2629/2026/",
+        "accessDate": "2026-11-16T14:01:00Z",
+        "PMID": "",
+        "PMCID": "",
+        "ISSN": "1994-0424",
+        "archive": "",
+        "archiveLocation": "",
+        "shortTitle": "The PolarRES dataset",
+        "language": "en",
+        "libraryCatalog": "DOI.org (Crossref)",
+        "callNumber": "",
+        "rights": "https://creativecommons.org/licenses/by/4.0/",
+        "extra": "",
+        "tags": [],
+        "collections": [
+          "ZZ8P57VC"
+        ],
+        "relations": {},
+        "dateAdded": "2026-11-16T14:01:00Z",
+        "dateModified": "2026-11-16T14:01:00Z"
+      }
+    },
+    {
       "key": "924MB3RS",
       "version": 1970,
       "library": {
@@ -70132,182 +70318,6 @@
         "relations": {},
         "dateAdded": "2025-10-14T08:34:55Z",
         "dateModified": "2025-10-14T08:34:55Z"
-      }
-    },
-    {
-      "key": "NUR38MPU",
-      "version": 382,
-      "library": {
-        "type": "group",
-        "id": 5816477,
-        "name": "WCRP-CORDEX",
-        "links": {
-          "alternate": {
-            "href": "https://www.zotero.org/groups/wcrp-cordex",
-            "type": "text/html"
-          }
-        }
-      },
-      "links": {
-        "self": {
-          "href": "https://api.zotero.org/groups/5816477/items/NUR38MPU",
-          "type": "application/json"
-        },
-        "alternate": {
-          "href": "https://www.zotero.org/groups/wcrp-cordex/items/NUR38MPU",
-          "type": "text/html"
-        }
-      },
-      "meta": {
-        "createdByUser": {
-          "id": 16221,
-          "username": "jesusff",
-          "name": "Jesus Fernandez",
-          "links": {
-            "alternate": {
-              "href": "https://www.zotero.org/jesusff",
-              "type": "text/html"
-            }
-          }
-        },
-        "creatorSummary": "Gilbert et al.",
-        "parsedDate": "2025-10-09",
-        "numChildren": 0
-      },
-      "data": {
-        "key": "NUR38MPU",
-        "version": 382,
-        "itemType": "preprint",
-        "title": "The PolarRES dataset: a state-of-the-art regional climate model ensemble for understanding Antarctic climate",
-        "creators": [
-          {
-            "creatorType": "author",
-            "firstName": "Ella",
-            "lastName": "Gilbert"
-          },
-          {
-            "creatorType": "author",
-            "firstName": "José Abraham",
-            "lastName": "Torres-Alavez"
-          },
-          {
-            "creatorType": "author",
-            "firstName": "Marte G.",
-            "lastName": "Hofsteenge"
-          },
-          {
-            "creatorType": "author",
-            "firstName": "Willem Jan",
-            "lastName": "Van De Berg"
-          },
-          {
-            "creatorType": "author",
-            "firstName": "Fredrik",
-            "lastName": "Boberg"
-          },
-          {
-            "creatorType": "author",
-            "firstName": "Ole Bøssing",
-            "lastName": "Christensen"
-          },
-          {
-            "creatorType": "author",
-            "firstName": "Christiaan Timo",
-            "lastName": "Van Dalum"
-          },
-          {
-            "creatorType": "author",
-            "firstName": "Xavier",
-            "lastName": "Fettweis"
-          },
-          {
-            "creatorType": "author",
-            "firstName": "Siddharth",
-            "lastName": "Gumber"
-          },
-          {
-            "creatorType": "author",
-            "firstName": "Nicolaj",
-            "lastName": "Hansen"
-          },
-          {
-            "creatorType": "author",
-            "firstName": "Christoph",
-            "lastName": "Kittel"
-          },
-          {
-            "creatorType": "author",
-            "firstName": "Clara",
-            "lastName": "Lambin"
-          },
-          {
-            "creatorType": "author",
-            "firstName": "Damien",
-            "lastName": "Maure"
-          },
-          {
-            "creatorType": "author",
-            "firstName": "Ruth",
-            "lastName": "Mottram"
-          },
-          {
-            "creatorType": "author",
-            "firstName": "Martin",
-            "lastName": "Olesen"
-          },
-          {
-            "creatorType": "author",
-            "firstName": "Andrew",
-            "lastName": "Orr"
-          },
-          {
-            "creatorType": "author",
-            "firstName": "Tony",
-            "lastName": "Phillips"
-          },
-          {
-            "creatorType": "author",
-            "firstName": "Maurice",
-            "lastName": "Van Tiggelen"
-          },
-          {
-            "creatorType": "author",
-            "firstName": "Kristiina",
-            "lastName": "Verro"
-          },
-          {
-            "creatorType": "author",
-            "firstName": "Priscilla A.",
-            "lastName": "Mooney"
-          }
-        ],
-        "abstractNote": "Abstract. Antarctica's weather and climate have global impacts, influencing weather patterns, ocean currents and sea levels worldwide. However, Antarctica is vast and complex, and the atmospheric processes that govern its climate are strongly influenced by its steep terrain, particularly around the coastal periphery. Our scientific understanding of this complex environment is hampered by the lack of reliable observations and gridded datasets at sufficiently high spatial and temporal resolution. High-resolution regional climate models, RCMs, can provide a solution to the sparsity of observational data and low resolution of reanalyses, facilitating more in-depth assessments of crucial climate variables like precipitation, winds and temperatures that are strongly influenced by topography. Here we present and evaluate a comprehensive, high-quality, ~ 11 km resolution RCM dataset: the PolarRES ensemble. We show that the ensemble largely out-performs ERA5, particularly for variables such as coastal winds and in characterising high-resolution regional precipitation patterns. There are no consistent seasonal differences in biases, but there are persistent regional biases. The Victoria Land region is the region the RCMs and ERA5 struggle the most with, which suggests that further investigation and model development is needed in this area. Each RCM has strengths and limitations, but overall the ensemble captures the observed weather and climate of Antarctica well. The PolarRES ensemble offers a novel and exciting way of evaluating climate processes and features, and we encourage researchers to use the data, which are freely available, to explore pertinent climate questions of local, regional and global significance.",
-        "genre": "",
-        "repository": "Ice sheets/Atmospheric Interactions",
-        "archiveID": "",
-        "place": "",
-        "date": "2025-10-9",
-        "series": "",
-        "seriesNumber": "",
-        "DOI": "10.5194/egusphere-2025-4214",
-        "citationKey": "",
-        "url": "https://egusphere.copernicus.org/preprints/2025/egusphere-2025-4214/",
-        "accessDate": "2025-10-13T08:18:44Z",
-        "archive": "",
-        "archiveLocation": "",
-        "shortTitle": "The PolarRES dataset",
-        "language": "",
-        "libraryCatalog": "DOI.org (Crossref)",
-        "callNumber": "",
-        "rights": "https://creativecommons.org/licenses/by/4.0/",
-        "extra": "",
-        "tags": [],
-        "collections": [
-          "ZZ8P57VC"
-        ],
-        "relations": {},
-        "dateAdded": "2025-10-13T08:18:44Z",
-        "dateModified": "2025-10-13T08:18:44Z"
       }
     },
     {
