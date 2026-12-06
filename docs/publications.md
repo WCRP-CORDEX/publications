@@ -2,7 +2,7 @@
 
 ## Table of Contents
 
-- [CORDEX-CMIP5](#collection-u95gjrqn) (575)
+- [CORDEX-CMIP5](#collection-u95gjrqn) (576)
   - [AFR](#collection-egfzwht3) (4)
   - [AUS](#collection-gshevjks) (6)
   - [CAS](#collection-nzpc9ui9) (1)
@@ -13,16 +13,17 @@
   - [MED](#collection-dkdv3kn4) (205)
   - [MNA](#collection-cjs9tnd5) (19)
   - [NAM](#collection-jdnpgsz4) (314)
+  - [SAM](#collection-eddkij6m) (1)
   - [SEA](#collection-rqjremil) (3)
   - [WAS](#collection-bsmf5qnm) (2)
-- [CORDEX-CMIP6](#collection-uygt8hav) (74)
+- [CORDEX-CMIP6](#collection-uygt8hav) (75)
   - [AFR](#collection-y9wwqtaw) (1)
   - [ANT](#collection-zz8p57vc) (1)
   - [AUS](#collection-pmfvbkw8) (22)
   - [CAM](#collection-5dkh37x7) (2)
   - [CAS](#collection-hv5iejp8) (2)
   - [CORE](#collection-qrteqdar) (2)
-  - [EAS](#collection-gvpp5p7s) (4)
+  - [EAS](#collection-gvpp5p7s) (5)
   - [EUR](#collection-cv6d6fcx) (8)
     - [Community publications](#collection-87rmmudx) (3)
   - [MED](#collection-cvb532f5) (21)
@@ -41,7 +42,7 @@
 ---
 
 <a id="collection-u95gjrqn"></a>
-## CORDEX-CMIP5 (575)
+## CORDEX-CMIP5 (576)
 
 ### 2025 (1)
 
@@ -814,6 +815,13 @@
 - Villasenor E.M.T. (n.d.) **Water Resources in the Borderlands of the Colorado River Basin: Climate Uncertainties, Anthropogenic Impacts, and U.S.-Mexico Binational Agreements—ProQuest**. *Retrieved November 13*. [https://www.proquest.com/docview/2436366596?pq-origsite=gscholar&fromopenview=true&sourcetype=Dissertations%20&%20Theses](https://www.proquest.com/docview/2436366596?pq-origsite=gscholar&fromopenview=true&sourcetype=Dissertations%20&%20Theses)
 - Weathers M. (n.d.) **Bioretention Cell Performance Under Shifting Precipitation Patterns Across the Contiguous United States**.
 
+<a id="collection-eddkij6m"></a>
+### SAM (1)
+
+#### 2026 (1)
+
+- Balmaceda-Huarte R., Casanueva A., Bettolli M.L. (2026) **Bias adjustment of multivariable heat-stress indices: evaluation of CORDEX historical simulations over southeastern South America**. *DOI.org (Crossref)*. [10.5194/egusphere-2026-5472](https://doi.org/10.5194/egusphere-2026-5472)
+
 <a id="collection-rqjremil"></a>
 ### SEA (3)
 
@@ -838,7 +846,7 @@
 - Ali S., Reboita M.S., Kiani R.S. (2021) **21st century precipitation and monsoonal shift over Pakistan and Upper Indus Basin (UIB) using high-resolution projections**. *Science of The Total Environment*. [10.1016/j.scitotenv.2021.149139](https://doi.org/10.1016/j.scitotenv.2021.149139)
 
 <a id="collection-uygt8hav"></a>
-## CORDEX-CMIP6 (74)
+## CORDEX-CMIP6 (75)
 
 ### 2024 (1)
 
@@ -933,11 +941,12 @@
 - Coppola E., Giorgi F., Giuliani G., Pichelli E., Ciarlo J.M., Raffaele F., Nogherotto R., Reboita M.S., Lu C., Zazulie N., Vargas-Heinz L., Cardoso A.A., De Leeuw J. (2025) **The 5th generation regional climate modeling system, RegCM5: the first convection-permitting European wide simulation and validation over the CORDEX-CORE domains**. *Climate Dynamics*. [10.1007/s00382-025-07913-3](https://doi.org/10.1007/s00382-025-07913-3)
 
 <a id="collection-gvpp5p7s"></a>
-### EAS (4)
+### EAS (5)
 
-#### 2026 (1)
+#### 2026 (2)
 
 - Cruz F., Lake I., Burgin L., Nilsson L., Dado J.M., Dela Paz M.A., Ferrer I.G., Ngo-Duc T., Osborne R., Prag A., Ratilla D.C., San Juan F.U., Shrestha M.S. (2026) **Codesigning Learning Pathways to Bridge the Climate Science–Action Gap in Asia**. *Bulletin of the American Meteorological Society*. [10.1175/BAMS-D-26-0179.1](https://doi.org/10.1175/BAMS-D-26-0179.1)
+- Kim T.-J., Kim J.-U., Shim J.-K., Choi M.-J., Boo K.-O., Min S.-K., Cha D.-H., Chang E.-C. (2026) **Evaluating a WRF Multi-Physics Ensemble for Historical Climate Simulations over the CORDEX-EA Phase 2 Domain**. *Atmosphere*. [10.3390/atmos17111118](https://doi.org/10.3390/atmos17111118)
 
 #### 2025 (2)
 

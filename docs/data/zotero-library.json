@@ -5,6 +5,46 @@
   },
   "collections": [
     {
+      "key": "EDDKIJ6M",
+      "version": 1975,
+      "library": {
+        "type": "group",
+        "id": 5816477,
+        "name": "WCRP-CORDEX",
+        "links": {
+          "alternate": {
+            "href": "https://www.zotero.org/groups/wcrp-cordex",
+            "type": "text/html"
+          }
+        }
+      },
+      "links": {
+        "self": {
+          "href": "https://api.zotero.org/groups/5816477/collections/EDDKIJ6M",
+          "type": "application/json"
+        },
+        "alternate": {
+          "href": "https://www.zotero.org/groups/wcrp-cordex/collections/EDDKIJ6M",
+          "type": "text/html"
+        },
+        "up": {
+          "href": "https://api.zotero.org/groups/5816477/collections/U95GJRQN",
+          "type": "application/json"
+        }
+      },
+      "meta": {
+        "numCollections": 0,
+        "numItems": 1
+      },
+      "data": {
+        "key": "EDDKIJ6M",
+        "version": 1975,
+        "name": "SAM",
+        "parentCollection": "U95GJRQN",
+        "relations": {}
+      }
+    },
+    {
       "key": "Q6MV4LZQ",
       "version": 1962,
       "library": {
@@ -1046,7 +1086,7 @@
       },
       "meta": {
         "numCollections": 0,
-        "numItems": 4
+        "numItems": 5
       },
       "data": {
         "key": "GVPP5P7S",
@@ -1357,7 +1397,7 @@
         }
       },
       "meta": {
-        "numCollections": 11,
+        "numCollections": 12,
         "numItems": 2
       },
       "data": {
@@ -1370,6 +1410,223 @@
     }
   ],
   "items": [
+    {
+      "key": "S3NHDYBB",
+      "version": 1977,
+      "library": {
+        "type": "group",
+        "id": 5816477,
+        "name": "WCRP-CORDEX",
+        "links": {
+          "alternate": {
+            "href": "https://www.zotero.org/groups/wcrp-cordex",
+            "type": "text/html"
+          }
+        }
+      },
+      "links": {
+        "self": {
+          "href": "https://api.zotero.org/groups/5816477/items/S3NHDYBB",
+          "type": "application/json"
+        },
+        "alternate": {
+          "href": "https://www.zotero.org/groups/wcrp-cordex/items/S3NHDYBB",
+          "type": "text/html"
+        }
+      },
+      "meta": {
+        "createdByUser": {
+          "id": 16221,
+          "username": "jesusff",
+          "name": "Jesus Fernandez",
+          "links": {
+            "alternate": {
+              "href": "https://www.zotero.org/jesusff",
+              "type": "text/html"
+            }
+          }
+        },
+        "creatorSummary": "Kim et al.",
+        "parsedDate": "2026-11-12",
+        "numChildren": 0
+      },
+      "data": {
+        "key": "S3NHDYBB",
+        "version": 1977,
+        "itemType": "journalArticle",
+        "title": "Evaluating a WRF Multi-Physics Ensemble for Historical Climate Simulations over the CORDEX-EA Phase 2 Domain",
+        "creators": [
+          {
+            "creatorType": "author",
+            "firstName": "Tae-Jun",
+            "lastName": "Kim"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Jin-Uk",
+            "lastName": "Kim"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Jae-Kwan",
+            "lastName": "Shim"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Myung-Ju",
+            "lastName": "Choi"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Kyung-On",
+            "lastName": "Boo"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Seung-Ki",
+            "lastName": "Min"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Dong-Hyun",
+            "lastName": "Cha"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Eun-Chul",
+            "lastName": "Chang"
+          }
+        ],
+        "abstractNote": "In this study, we comprehensively evaluate the simulation performance of a 12 km high-resolution multi-physics ensemble of the Weather Research and Forecasting (WRF) model, utilizing the CORDEX-East Asia (CORDEX-EA) Phase 2 grid domain. An eight-member ensemble was constructed by combining two schemes each for microphysics (MPS), planetary boundary layer (PBL), and cumulus parameterization (CPS). Although continuous simulations were conducted for a 46-year period (1979–2024), this performance evaluation focuses on various variables during a recent 20-year period (2005–2024). Validated against observational and reanalysis datasets, the ensemble members demonstrated highly capable overall performance for the surface and low tropospheric variables, with Taylor skill scores exceeding 0.7. However, simulation performance varied substantially across variables, seasons, and physics scheme combinations, with mean bias remaining a crucial factor to be considered. They successfully captured the spatiotemporal patterns of temperature and precipitation, albeit with distinct sensitivities to the chosen physics combinations. In particular, the CPS–PBL combination played the critical role in shaping inter-model variabilities through modulating precipitation over the Western North Pacific. The ensemble mean approach mitigated the sensitivities associated with individual physics configurations, thereby demonstrating robust overall performance. Further analysis for the Korean Peninsula reveals that the influence of physics combinations depends on the target analysis region. These results offer critical scientific insights into optimal physics selection and ensemble configuration for climate change scenarios over East Asia, while also providing a solid foundation for interpreting future regional climate projections based on the upcoming AR7 scenarios.",
+        "publicationTitle": "Atmosphere",
+        "publisher": "",
+        "place": "",
+        "date": "2026-11-12",
+        "volume": "17",
+        "issue": "11",
+        "section": "",
+        "partNumber": "",
+        "partTitle": "",
+        "pages": "1118",
+        "series": "",
+        "seriesTitle": "",
+        "seriesText": "",
+        "journalAbbreviation": "Atmosphere",
+        "DOI": "10.3390/atmos17111118",
+        "citationKey": "",
+        "url": "https://www.mdpi.com/2073-4433/17/11/1118",
+        "accessDate": "2026-12-01T11:52:15Z",
+        "PMID": "",
+        "PMCID": "",
+        "ISSN": "2073-4433",
+        "archive": "",
+        "archiveLocation": "",
+        "shortTitle": "",
+        "language": "en",
+        "libraryCatalog": "DOI.org (Crossref)",
+        "callNumber": "",
+        "rights": "",
+        "extra": "",
+        "tags": [],
+        "collections": [
+          "GVPP5P7S"
+        ],
+        "relations": {},
+        "dateAdded": "2026-12-01T11:52:15Z",
+        "dateModified": "2026-12-01T11:52:15Z"
+      }
+    },
+    {
+      "key": "A6YAZ3LS",
+      "version": 1976,
+      "library": {
+        "type": "group",
+        "id": 5816477,
+        "name": "WCRP-CORDEX",
+        "links": {
+          "alternate": {
+            "href": "https://www.zotero.org/groups/wcrp-cordex",
+            "type": "text/html"
+          }
+        }
+      },
+      "links": {
+        "self": {
+          "href": "https://api.zotero.org/groups/5816477/items/A6YAZ3LS",
+          "type": "application/json"
+        },
+        "alternate": {
+          "href": "https://www.zotero.org/groups/wcrp-cordex/items/A6YAZ3LS",
+          "type": "text/html"
+        }
+      },
+      "meta": {
+        "createdByUser": {
+          "id": 16221,
+          "username": "jesusff",
+          "name": "Jesus Fernandez",
+          "links": {
+            "alternate": {
+              "href": "https://www.zotero.org/jesusff",
+              "type": "text/html"
+            }
+          }
+        },
+        "creatorSummary": "Balmaceda-Huarte et al.",
+        "parsedDate": "2026-11-11",
+        "numChildren": 0
+      },
+      "data": {
+        "key": "A6YAZ3LS",
+        "version": 1976,
+        "itemType": "preprint",
+        "title": "Bias adjustment of multivariable heat-stress indices: evaluation of CORDEX historical simulations over southeastern South America",
+        "creators": [
+          {
+            "creatorType": "author",
+            "firstName": "Rocio",
+            "lastName": "Balmaceda-Huarte"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Ana",
+            "lastName": "Casanueva"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Maria Laura",
+            "lastName": "Bettolli"
+          }
+        ],
+        "abstractNote": "Abstract. Regional Climate Models (RCMs) provide high-resolution climate information, particularly relevant in southern South America, where complex topography and land–coast contrasts strongly influence climate variability. However, systematic biases in RCM simulations can limit their use in impact studies, especially those based on climate indices exceeding absolute thresholds, such as heat stress. Bias adjustment (BA) methods are commonly applied to adjust these biases, but their application in a multivariate context and under climate change conditions remains challenging. This study evaluates multiple BA methods alongside different adjustment strategies over southeastern South America, focusing on two multivariate heat stress indices derived from temperature and humidity variables and with different sensitivity to their input variables: wet-bulb temperature (WBT) and simplified wet-bulb globe temperature (sWBGT). BA methods were applied to CORDEX-RCM historical simulations using the high-resolution MSWX dataset as reference. Direct adjustment of the thermal indices was compared with indirect approaches, in which temperature and either specific or relative humidity were adjusted prior to index calculation. Univariate and multivariate BA methods, including trend- and non-trend-preserving approaches, were evaluated under a cross-validation framework during 24 austral summers (1982–2005). For both indices, the lowest biases were found under the direct approach (i.e., adjusting the indices directly), although multivariate methods achieved comparable performance when the indices were adjusted indirectly (i.e., adjusting individual variables prior to index calculation). Within the indirect approaches, univariate methods yielded similar results, with no clear advantage of trend-preserving methods during the historical period. Multivariate methods provided additional improvements in some RCM simulations in which the dependence structure between temperature and humidity was not realistically represented. Notwithstanding this, biases in the derived indices also depended on the choice of humidity input variable, with adjustment based on specific humidity generally providing better results than adjusting relative humidity, especially for the WBT. Overall, this study provides insight into the suitability of the BA methods for estimating multivariate thermal indices and paves the way for future assessments of heat stress conditions over South America.",
+        "genre": "",
+        "repository": "Climate and Earth system modeling",
+        "archiveID": "",
+        "place": "",
+        "date": "2026-11-11",
+        "series": "",
+        "seriesNumber": "",
+        "DOI": "10.5194/egusphere-2026-5472",
+        "citationKey": "",
+        "url": "https://egusphere.copernicus.org/preprints/2026/egusphere-2026-5472/",
+        "accessDate": "2026-12-01T11:41:38Z",
+        "archive": "",
+        "archiveLocation": "",
+        "shortTitle": "Bias adjustment of multivariable heat-stress indices",
+        "language": "",
+        "libraryCatalog": "DOI.org (Crossref)",
+        "callNumber": "",
+        "rights": "https://creativecommons.org/licenses/by/4.0/",
+        "extra": "",
+        "tags": [],
+        "collections": [
+          "EDDKIJ6M"
+        ],
+        "relations": {},
+        "dateAdded": "2026-12-01T11:41:38Z",
+        "dateModified": "2026-12-01T11:41:38Z"
+      }
+    },
     {
       "key": "22ZUISQL",
       "version": 1971,
