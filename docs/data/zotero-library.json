@@ -1411,6 +1411,154 @@
   ],
   "items": [
     {
+      "key": "GINA8PK3",
+      "version": 1980,
+      "library": {
+        "type": "group",
+        "id": 5816477,
+        "name": "WCRP-CORDEX",
+        "links": {
+          "alternate": {
+            "href": "https://www.zotero.org/groups/wcrp-cordex",
+            "type": "text/html"
+          }
+        }
+      },
+      "links": {
+        "self": {
+          "href": "https://api.zotero.org/groups/5816477/items/GINA8PK3",
+          "type": "application/json"
+        },
+        "alternate": {
+          "href": "https://www.zotero.org/groups/wcrp-cordex/items/GINA8PK3",
+          "type": "text/html"
+        }
+      },
+      "meta": {
+        "createdByUser": {
+          "id": 16221,
+          "username": "jesusff",
+          "name": "Jesus Fernandez",
+          "links": {
+            "alternate": {
+              "href": "https://www.zotero.org/jesusff",
+              "type": "text/html"
+            }
+          }
+        },
+        "creatorSummary": "Yu et al.",
+        "parsedDate": "2025",
+        "numChildren": 0
+      },
+      "data": {
+        "key": "GINA8PK3",
+        "version": 1980,
+        "itemType": "journalArticle",
+        "title": "High-resolution dynamically downscaled projections of future extreme temperatures, heatwaves and exposure in Southeast Asia",
+        "creators": [
+          {
+            "creatorType": "author",
+            "firstName": "Jianjun",
+            "lastName": "Yu"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Aurel F.",
+            "lastName": "Moise"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Sandeep",
+            "lastName": "Sahany"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Venkatraman",
+            "lastName": "Prasanna"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Xin Rong",
+            "lastName": "Chua"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Chen",
+            "lastName": "Chen"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Muhammad E.E.",
+            "lastName": "Hassim"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Gerald",
+            "lastName": "Lim"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Fei",
+            "lastName": "Luo"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Anupam",
+            "lastName": "Kumar"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Puyang",
+            "lastName": "Liu"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Pavan Harika",
+            "lastName": "Raavi"
+          }
+        ],
+        "abstractNote": "",
+        "publicationTitle": "Science of The Total Environment",
+        "publisher": "",
+        "place": "",
+        "date": "06/2025",
+        "volume": "980",
+        "issue": "",
+        "section": "",
+        "partNumber": "",
+        "partTitle": "",
+        "pages": "179501",
+        "series": "",
+        "seriesTitle": "",
+        "seriesText": "",
+        "journalAbbreviation": "Science of The Total Environment",
+        "DOI": "10.1016/j.scitotenv.2025.179501",
+        "citationKey": "",
+        "url": "https://linkinghub.elsevier.com/retrieve/pii/S0048969725011386",
+        "accessDate": "2026-05-18T11:00:11Z",
+        "PMID": "",
+        "PMCID": "",
+        "ISSN": "00489697",
+        "archive": "",
+        "archiveLocation": "",
+        "shortTitle": "",
+        "language": "en",
+        "libraryCatalog": "DOI.org (Crossref)",
+        "callNumber": "",
+        "rights": "",
+        "extra": "",
+        "tags": [],
+        "collections": [
+          "Z3QXRAZW"
+        ],
+        "relations": {
+          "dc:replaces": "http://zotero.org/groups/5816477/items/9I6KWPDQ"
+        },
+        "dateAdded": "2026-05-18T11:00:11Z",
+        "dateModified": "2026-12-18T19:36:55Z"
+      }
+    },
+    {
       "key": "S3NHDYBB",
       "version": 1977,
       "library": {
@@ -62116,152 +62264,6 @@
         "relations": {},
         "dateAdded": "2026-05-22T11:37:50Z",
         "dateModified": "2026-05-22T11:38:53Z"
-      }
-    },
-    {
-      "key": "GINA8PK3",
-      "version": 594,
-      "library": {
-        "type": "group",
-        "id": 5816477,
-        "name": "WCRP-CORDEX",
-        "links": {
-          "alternate": {
-            "href": "https://www.zotero.org/groups/wcrp-cordex",
-            "type": "text/html"
-          }
-        }
-      },
-      "links": {
-        "self": {
-          "href": "https://api.zotero.org/groups/5816477/items/GINA8PK3",
-          "type": "application/json"
-        },
-        "alternate": {
-          "href": "https://www.zotero.org/groups/wcrp-cordex/items/GINA8PK3",
-          "type": "text/html"
-        }
-      },
-      "meta": {
-        "createdByUser": {
-          "id": 16221,
-          "username": "jesusff",
-          "name": "Jesus Fernandez",
-          "links": {
-            "alternate": {
-              "href": "https://www.zotero.org/jesusff",
-              "type": "text/html"
-            }
-          }
-        },
-        "creatorSummary": "Yu et al.",
-        "parsedDate": "2025",
-        "numChildren": 0
-      },
-      "data": {
-        "key": "GINA8PK3",
-        "version": 594,
-        "itemType": "journalArticle",
-        "title": "High-resolution dynamically downscaled projections of future extreme temperatures, heatwaves and exposure in Southeast Asia",
-        "creators": [
-          {
-            "creatorType": "author",
-            "firstName": "Jianjun",
-            "lastName": "Yu"
-          },
-          {
-            "creatorType": "author",
-            "firstName": "Aurel F.",
-            "lastName": "Moise"
-          },
-          {
-            "creatorType": "author",
-            "firstName": "Sandeep",
-            "lastName": "Sahany"
-          },
-          {
-            "creatorType": "author",
-            "firstName": "Venkatraman",
-            "lastName": "Prasanna"
-          },
-          {
-            "creatorType": "author",
-            "firstName": "Xin Rong",
-            "lastName": "Chua"
-          },
-          {
-            "creatorType": "author",
-            "firstName": "Chen",
-            "lastName": "Chen"
-          },
-          {
-            "creatorType": "author",
-            "firstName": "Muhammad E.E.",
-            "lastName": "Hassim"
-          },
-          {
-            "creatorType": "author",
-            "firstName": "Gerald",
-            "lastName": "Lim"
-          },
-          {
-            "creatorType": "author",
-            "firstName": "Fei",
-            "lastName": "Luo"
-          },
-          {
-            "creatorType": "author",
-            "firstName": "Anupam",
-            "lastName": "Kumar"
-          },
-          {
-            "creatorType": "author",
-            "firstName": "Puyang",
-            "lastName": "Liu"
-          },
-          {
-            "creatorType": "author",
-            "firstName": "Pavan Harika",
-            "lastName": "Raavi"
-          }
-        ],
-        "abstractNote": "",
-        "publicationTitle": "Science of The Total Environment",
-        "publisher": "",
-        "place": "",
-        "date": "06/2025",
-        "volume": "980",
-        "issue": "",
-        "section": "",
-        "partNumber": "",
-        "partTitle": "",
-        "pages": "179501",
-        "series": "",
-        "seriesTitle": "",
-        "seriesText": "",
-        "journalAbbreviation": "Science of The Total Environment",
-        "DOI": "10.1016/j.scitotenv.2025.179501",
-        "citationKey": "",
-        "url": "https://linkinghub.elsevier.com/retrieve/pii/S0048969725011386",
-        "accessDate": "2026-05-18T11:00:11Z",
-        "PMID": "",
-        "PMCID": "",
-        "ISSN": "00489697",
-        "archive": "",
-        "archiveLocation": "",
-        "shortTitle": "",
-        "language": "en",
-        "libraryCatalog": "DOI.org (Crossref)",
-        "callNumber": "",
-        "rights": "",
-        "extra": "",
-        "tags": [],
-        "collections": [
-          "Z3QXRAZW"
-        ],
-        "relations": {},
-        "dateAdded": "2026-05-18T11:00:11Z",
-        "dateModified": "2026-05-18T11:00:11Z"
       }
     },
     {
